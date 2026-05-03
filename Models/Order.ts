@@ -5,7 +5,6 @@ export interface IOrder extends Document {
   customerName: string;
   phone: string;
   address: string;
-  area: string;
   items: {
     name: string;
     quantity: number;
@@ -21,7 +20,6 @@ const OrderSchema: Schema = new Schema({
   customerName: { type: String, required: true },
   phone: { type: String, required: true },
   address: { type: String, required: true },
-  area: { type: String, required: true },
   items: [
     {
       name: { type: String, required: true },
