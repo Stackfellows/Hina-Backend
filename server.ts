@@ -29,7 +29,7 @@ app.use('/api/expenses', expenseRoutes);
 app.use('/api/feedbacks', feedbackRoutes);
 
 app.get('/', (req, res) => {
-  res.send('Hina\'s Kitchen API is running...');
+  res.send('API is running');
 });
 
 const PORT = process.env.PORT || 5000;
