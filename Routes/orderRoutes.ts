@@ -1,6 +1,6 @@
 import express from 'express';
-import Order from '../Models/Order.js';
-import Counter from '../Models/Counter.js';
+import Order from '../Models/Order';
+import Counter from '../Models/Counter';
 
 const router = express.Router();
 

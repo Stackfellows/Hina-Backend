@@ -1,6 +1,6 @@
 import express from 'express';
-import Menu from '../Models/Menu.js';
-import { upload } from '../Middelware/cloudinary.js';
+import Menu from '../Models/Menu';
+import { upload } from '../Middelware/cloudinary';
 
 const router = express.Router();
 
