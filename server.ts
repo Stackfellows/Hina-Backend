@@ -1,13 +1,13 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import cors from 'cors';
-import connectDB from './DB/connection';
-import menuRoutes from './Routes/menuRoutes';
-import adminRoutes from './Routes/adminRoutes';
-import orderRoutes from './Routes/orderRoutes';
-import userRoutes from './Routes/userRoutes';
-import expenseRoutes from './Routes/expenseRoutes';
-import feedbackRoutes from './Routes/feedbackRoutes';
+import connectDB from './DB/connection.js';
+import menuRoutes from './Routes/menuRoutes.js';
+import adminRoutes from './Routes/adminRoutes.js';
+import orderRoutes from './Routes/orderRoutes.js';
+import userRoutes from './Routes/userRoutes.js';
+import expenseRoutes from './Routes/expenseRoutes.js';
+import feedbackRoutes from './Routes/feedbackRoutes.js';
 
 dotenv.config();
 

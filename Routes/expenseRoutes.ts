@@ -1,5 +1,5 @@
 import express from 'express';
-import Expense from '../Models/Expense';
+import Expense from '../Models/Expense.js';
 
 const router = express.Router();
 

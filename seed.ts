@@ -1,8 +1,8 @@
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
-import Menu from './Models/Menu';
-import Order from './Models/Order';
-import User from './Models/User';
+import Menu from './Models/Menu.js';
+import Order from './Models/Order.js';
+import User from './Models/User.js';
 
 dotenv.config();
 
