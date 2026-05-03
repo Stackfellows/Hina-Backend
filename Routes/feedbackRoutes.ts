@@ -1,5 +1,5 @@
 import express from 'express';
-import Feedback from '../Models/Feedback.js';
+import Feedback from '../Models/Feedback';
 
 const router = express.Router();
 
