@@ -1,0 +1,6 @@
+{
+  "watch": ["server.ts", "Routes", "Models", "DB", "Middelware"],
+  "ext": "ts,json",
+  "ignore": ["node_modules", "package-lock.json"],
+  "exec": "tsx server.ts"
+}
